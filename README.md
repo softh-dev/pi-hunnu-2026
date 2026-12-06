@@ -1,4 +1,4 @@
-
+# Pi
 
 <p align="center">
   <a href="https://pi.dev">
@@ -12,8 +12,6 @@
 </p>
 
 > New issues and PRs from new contributors are auto-closed by default. Maintainers review auto-closed issues daily. See [CONTRIBUTING.md](CONTRIBUTING.md).
-
-# Pi
 
 Pi is a minimal, extensible agent harness that you can make your own.
 
@@ -106,7 +104,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines and [AGENTS.m
 
 在 Pi 的交互界面中，使用 `/export notes.md` 或 `/export notes.markdown`，可以将当前会话导出为可读的 Markdown 交接记录。
 
-详细运行说明、验收用例与截图清单见 [会话 Markdown 导出说明](docs/session-markdown-export.md)。
+详细运行说明、验收用例与截图清单见 [会话 Markdown 导出说明](docs/07-session-markdown-export.md)。
 
 示例：
 
