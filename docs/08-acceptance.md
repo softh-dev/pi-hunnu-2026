@@ -22,6 +22,7 @@
 - 功能复验版本：`fd5b264b7afec48e6e9697cf180e91d8a66db78c`，课程版 Pi `1.5.2`。
 - 启动方式：Windows PowerShell 中运行 `.\pi-test.bat`，直接运行小组仓库源码，不使用全局安装的 `pi`，不运行旧 `dist`。
 - 功能复验原始记录：[PR #6 复核评论](https://github.com/softh-dev/pi-hunnu-2026/pull/6#issuecomment-7456311956)。
+- 新目录确认：成员 C 在 [PR #8 确认评论](https://github.com/softh-dev/pi-hunnu-2026/pull/8#issuecomment-7486350908) 中说明，真实 Pi 复验使用独立的新检出目录 `D:\lab2\pi-hunnu-2026-acceptance`，检出版本为 `fd5b264b7afec48e6e9697cf180e91d8a66db78c`；验收期间只有生成的 `notes.md`、`out.md` 未跟踪文件，没有源码修改。
 - 干净工作区技术复核：2026-12-07 在新的 Git 工作区检出 `ef0cd4e95527869bd29b56e47334326845a52bd7`，Node.js `v24.18.0`、npm `11.16.0`。该复核用于确认安装、构建、单测和 CLI 回归，不替代成员 C 的真实 Pi 界面验收。
 
 `/export` 是内建命令，本功能不需要加载扩展。安装、启动、示例输入和预期结果见[运行说明第 3—6 节](07-session-markdown-export.md#3-环境要求)。
@@ -74,6 +75,7 @@
 - 功能实现 PR：[PR #5：序列化内核与单测](https://github.com/softh-dev/pi-hunnu-2026/pull/5)。
 - 导出路由 PR：[PR #6：`/export` 支持 `.md` 与 `.markdown`](https://github.com/softh-dev/pi-hunnu-2026/pull/6)。
 - 真实 Pi 复核：[成员 C 在 PR #6 的复核评论](https://github.com/softh-dev/pi-hunnu-2026/pull/6#issuecomment-7456311956)。
+- 独立新目录确认：[成员 C 在 PR #8 的确认评论](https://github.com/softh-dev/pi-hunnu-2026/pull/8#issuecomment-7486350908)。
 - 文档与截图 PR：[PR #7：运行说明与验收材料](https://github.com/softh-dev/pi-hunnu-2026/pull/7)。
 - 运行说明与逐条用例：[07-session-markdown-export.md](07-session-markdown-export.md)。
 - 七张运行截图：[docs/07-images](07-images/)，编号 S-01 至 S-07。
