@@ -1,16 +1,17 @@
+# Pi
+
 <p align="center">
   <a href="https://pi.dev">
     <img alt="pi logo" src="https://pi.dev/logo-auto.svg" width="128">
   </a>
 </p>
+
 <p align="center">
   <a href="https://discord.com/invite/3cU7Bz4UPx"><img alt="Discord" src="https://img.shields.io/badge/discord-community-5865F2?style=flat-square&logo=discord&logoColor=white" /></a>
   <a href="https://www.npmjs.com/package/@earendil-works/pi-coding-agent"><img alt="npm" src="https://img.shields.io/npm/v/@earendil-works/pi-coding-agent?style=flat-square" /></a>
 </p>
 
 > New issues and PRs from new contributors are auto-closed by default. Maintainers review auto-closed issues daily. See [CONTRIBUTING.md](CONTRIBUTING.md).
-
-# Pi
 
 Pi is a minimal, extensible agent harness that you can make your own.
 
@@ -97,7 +98,20 @@ If you need stronger boundaries, containerize or sandbox Pi. See [packages/codin
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines and [AGENTS.md](AGENTS.md) for project-specific rules (for both humans and agents).  Longer term plans for Pi can also be found in [RFCs](https://rfc.earendil.com/keyword/pi).
+See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines and [AGENTS.md](AGENTS.md) for project-specific rules (for both humans and agents). Longer term plans for Pi can also be found in [RFCs](https://rfc.rfc.com/keyword/pi).
+
+## 会话 Markdown 导出
+
+在 Pi 的交互界面中，使用 `/export notes.md` 或 `/export notes.markdown`，可以将当前会话导出为可读的 Markdown 交接记录。
+
+详细运行说明、验收用例与截图清单见 [会话 Markdown 导出说明](docs/07-session-markdown-export.md)。
+
+示例：
+
+```powershell
+.\pi-test.bat
+# 在 Pi 内输入：/export notes.md
+```
 
 ## Development
 
@@ -118,11 +132,9 @@ Build every public package into one coherent local artifact set:
 npm run pack:packages -- --out .artifacts/pi-packages
 ```
 
-This refreshes model data before building `pi-ai`. To avoid network access when
-model data is already hydrated, pass `--offline-model-data`.
+This refreshes model data before building `pi-ai`. To avoid network access when model data is already hydrated, pass `--offline-model-data`.
 
-Then configure an external project to consume one package and resolve all of
-its Pi dependencies from the same artifact set. npm is the default:
+Then configure an external project to consume one package and resolve all of its Pi dependencies from the same artifact set. npm is the default:
 
 ```bash
 node scripts/use-local-packages.mjs \
@@ -146,11 +158,7 @@ cd ../my-project
 pnpm install --ignore-scripts
 ```
 
-Repeat `--package` for each direct dependency. The command updates the
-consumer's `package.json` with content-addressed local `file:` references. It
-writes transitive overrides to `package.json` for npm or `pnpm-workspace.yaml`
-for pnpm. Keep the artifact directory available while installing or updating
-the consumer. Re-run both commands after changing Pi source.
+Repeat `--package` for each direct dependency. The command updates the consumer's `package.json` with content-addressed local `file:` references. It writes transitive overrides to `package.json` for npm or `pnpm-workspace.yaml` for pnpm. Keep the artifact directory available while installing or updating the consumer. Re-run both commands after changing Pi source.
 
 ## Building standalone binaries from release source
 
@@ -189,7 +197,7 @@ For the full explanation, see [this post on X](https://x.com/badlogicgames/statu
 
 To publish sessions, use [`badlogic/pi-share-hf`](https://github.com/badlogic/pi-share-hf). Read its README.md for setup instructions. All you need is a Hugging Face account, the Hugging Face CLI, and `pi-share-hf`.
 
-You can also watch [this video](https://x.com/badlogicgames/status/2041151967695634619), where I show how I publish my `pi-mono` sessions.
+You can also watch [this video](https://x.com/badlogicgames/status/2041151967695634619), where I show how I publish my `pi-mono` work sessions.
 
 I regularly publish my own `pi-mono` work sessions here:
 
