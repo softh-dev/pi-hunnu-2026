@@ -25,9 +25,11 @@ Markdown 导出不包含 thinking、工具结果全文、token 与费用明细�
 | 项目 | 内容 |
 | --- | --- |
 | 基线提交号 | `c3cc91632d0a1950fb122605b190233f2aa0006e`（2026-11-15，`feat(p2): ordered file pills in the composer, files marked in place for the model`） |
-| 交付提交号 | `<实践 08 时填入>` |
-| 本文用例验证所用的 main 提交 | `fd5b264b7`（已包含 PR #5 序列化内核与 PR #6 导出路由） |
+| 功能交付提交号 | [`fd5b264b7afec48e6e9697cf180e91d8a66db78c`](https://github.com/softh-dev/pi-hunnu-2026/commit/fd5b264b7afec48e6e9697cf180e91d8a66db78c)（包含 PR #5 与 PR #6） |
+| 本文用例验证所用的 main 提交 | `fd5b264b7`（与功能交付提交相同） |
 | 课程版 Pi 版本 | `1.5.2`（通过 `.\pi-test.bat --version` 验证） |
+
+实践 08 固定版本验收记录见 [08-acceptance.md](08-acceptance.md)。
 
 ## 3. 环境要求
 

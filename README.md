@@ -98,13 +98,13 @@ If you need stronger boundaries, containerize or sandbox Pi. See [packages/codin
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines and [AGENTS.md](AGENTS.md) for project-specific rules (for both humans and agents). Longer term plans for Pi can also be found in [RFCs](https://rfc.rfc.com/keyword/pi).
+See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines and [AGENTS.md](AGENTS.md) for project-specific rules (for both humans and agents). Longer term plans for Pi can also be found in [RFCs](https://rfc.earendil.com/keyword/pi).
 
 ## 会话 Markdown 导出
 
 在 Pi 的交互界面中，使用 `/export notes.md` 或 `/export notes.markdown`，可以将当前会话导出为可读的 Markdown 交接记录。
 
-详细运行说明、验收用例与截图清单见 [会话 Markdown 导出说明](docs/07-session-markdown-export.md)。
+详细运行说明、验收用例与截图清单见 [会话 Markdown 导出说明](docs/07-session-markdown-export.md)，固定版本验收记录见 [实践 08 验收报告](docs/08-acceptance.md)。
 
 示例：
 
