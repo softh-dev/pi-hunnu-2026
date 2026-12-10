@@ -205,7 +205,7 @@ Get-Content .\cli-out.html -Encoding UTF8 -TotalCount 1
 | S-01 | `/session` 会话信息面板，展示会话 ID、消息数及 Token 统计 | ![S-01](07-images/s07-01-session-info.png) |
 | S-02 | 执行 `.\pi-test.bat --version`，确认课程版 Pi 为 1.5.2 | ![S-02](07-images/s07-02-version.png) |
 | S-03 | 读取 Markdown 导出文件，统计用户、助手、工具调用数量，并检查不包含 HTML 文档标记 | ![S-03](07-images/s07-03-normal-export.png) |
-| S-04 | 检查子目录导出的 `notes\a.md` 和空会话文件 `empty.md` 的元信息 | ![S-04](07-images/s07-04-subdir-and-empty.png) |
+| S-04 | 检查子目录导出的 `notes\a.md` 和空会话文件 `empty.md` 的元信息 | ![S-04](07-images/s07-04-subdir-export.png) |
 | S-05 | 空会话状态面板，展示消息数和 Token 均为 0 的会话状态 | ![S-05](07-images/s07-05-empty-session.png) |
 | S-06 | 执行 CLI `--export`，确认生成的 `cli-out.html` 为 HTML 格式 | ![S-06](07-images/s07-06-cli-export.png) |
 | S-07 | 输入 `/ex` 查看命令补全，确认 `export` 命令支持相应导出格式 | ![S-07](07-images/s07-07-command-palette.png) |
