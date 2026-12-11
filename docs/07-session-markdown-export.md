@@ -146,7 +146,7 @@ Markdown 文件结构示例：
 
 | 编号 | 操作 | 预期结果 | 证据位置 |
 | --- | --- | --- | --- |
-| N-01 | 构造含 3 条用户消息、2 次工具调用的会话，执行 `/session` 记录数字，再执行 `/export notes.md`，退出后检查文件 | 生成 `notes.md`；首行以 `# ` 开头；有 3 个 `## 用户`；`## 助手` 的数量等于内容非空的助手回复数；有 2 行 `- 工具调用`；不含 `<!DOCTYPE html>` | PR #6 复核评论；截图 S-01、S-03 |
+| N-01 | 构造含 3 条用户消息、2 次工具调用的会话，执行 `/session` 记录数字，再执行 `/export notes.md`，退出后检查文件 | 生成 `notes.md`；首行以 `# ` 开头；有 3 个 `## 用户`；`## 助手` 的数量等于内容非空的助手回复数；有 2 行 `- 工具调用`；不含 `<!DOCTYPE html>` | PR #6 复核评论<br>截图 S-01<br><img src="07-images/s07-01-session-info.png" width="300" alt="截图 S-01：/session 会话信息面板"><br>截图 S-03<br><img src="07-images/s07-03-normal-export.png" width="300" alt="截图 S-03：notes.md 计数检查"> |
 
 检查命令：
 
@@ -166,9 +166,9 @@ Select-String .\notes.md -Pattern '<!DOCTYPE html>'
 
 | 编号 | 操作 | 预期结果 | 证据位置 |
 | --- | --- | --- | --- |
-| B-01 | 输出到不存在的子目录：执行 `/export notes\a.md` | 目录 `notes` 被自动创建，文件生成，内容为合法 Markdown | 截图 S-04 |
-| B-02 | 空会话：执行 `/new` 后立即 `/export empty.md` | 不报错；文件只含标题与四行元信息，没有 `## 用户`、`## 助手` | 截图 S-04、S-05 |
-| B-03 | 中文内容：用 `-Encoding UTF8` 读取 N-01 生成的文件 | 中文不乱码；换行为 LF；末尾恰好一个换行 | 截图 S-03 |
+| B-01 | 输出到不存在的子目录：执行 `/export notes\a.md` | 目录 `notes` 被自动创建，文件生成，内容为合法 Markdown | 截图 S-04<br><img src="07-images/s07-04-subdir-export.png" width="300" alt="截图 S-04：子目录导出的 notes\a.md 与空会话 empty.md 元信息"> |
+| B-02 | 空会话：执行 `/new` 后立即 `/export empty.md` | 不报错；文件只含标题与四行元信息，没有 `## 用户`、`## 助手` | 截图 S-04<br><img src="07-images/s07-04-subdir-export.png" width="260" alt="截图 S-04：子目录导出的 notes\a.md 与空会话 empty.md 元信息"><br>截图 S-05<br><img src="07-images/s07-05-empty-session.png" width="260" alt="截图 S-05：空会话状态面板"> |
+| B-03 | 中文内容：用 `-Encoding UTF8` 读取 N-01 生成的文件 | 中文不乱码；换行为 LF；末尾恰好一个换行 | 截图 S-03<br><img src="07-images/s07-03-normal-export.png" width="300" alt="截图 S-03：notes.md 计数检查"> |
 
 已记录的实测结果：B-01 生成成功，内容以 `# Session ...` 开头并带元信息；B-02 的 `empty.md` 只有标题与四行元信息，状态行显示导出路径为绝对路径。
 
@@ -178,11 +178,11 @@ Select-String .\notes.md -Pattern '<!DOCTYPE html>'
 
 | 编号 | 操作 | 预期结果 | 证据位置 |
 | --- | --- | --- | --- |
-| R-01 | 执行 `/export out.jsonl`，检查首行 | 首行含 `"type":"session"`，仍是 JSONL | 文字实测结果 |
-| R-02 | 执行 `/export out.html`，检查首行 | 首行为 `<!DOCTYPE html>`，仍是 HTML | 文字实测结果 |
-| R-03 | 执行 `/session` | 正常输出 Session Info，含 Messages、Tokens 等统计，数字与对话一致 | 截图 S-01 |
-| R-04 | 命令行执行 `.\pi-test.bat --export "<会话文件路径>" cli-out.html` | 输出 `Exported to: cli-out.html`；首行为 `<!DOCTYPE html>`，`--export` 仍只导出 HTML | 截图 S-06 |
-| R-05 | 在输入框键入 `/ex`，查看命令面板（只看，不要按回车） | `export` 的描述为 `Export session (HTML default, or specify path: .html/.jsonl/.md/.markdown)` | 截图 S-07 |
+| R-01 | 执行 `/export out.jsonl`，检查首行 | 首行含 `"type":"session"`，仍是 JSONL | 文字实测结果（本行无对应截图） |
+| R-02 | 执行 `/export out.html`，检查首行 | 首行为 `<!DOCTYPE html>`，仍是 HTML | 文字实测结果（本行无对应截图） |
+| R-03 | 执行 `/session` | 正常输出 Session Info，含 Messages、Tokens 等统计，数字与对话一致 | 截图 S-01<br><img src="07-images/s07-01-session-info.png" width="300" alt="截图 S-01：/session 会话信息面板"> |
+| R-04 | 命令行执行 `.\pi-test.bat --export "<会话文件路径>" cli-out.html` | 输出 `Exported to: cli-out.html`；首行为 `<!DOCTYPE html>`，`--export` 仍只导出 HTML | 截图 S-06<br><img src="07-images/s07-06-cli-export.png" width="300" alt="截图 S-06：CLI --export 生成 cli-out.html"> |
+| R-05 | 在输入框键入 `/ex`，查看命令面板（只看，不要按回车） | `export` 的描述为 `Export session (HTML default, or specify path: .html/.jsonl/.md/.markdown)` | 截图 S-07<br><img src="07-images/s07-07-command-palette.png" width="300" alt="截图 S-07：输入 /ex 查看命令补全"> |
 
 检查命令：
 
